@@ -10,7 +10,7 @@ repos:
   vscode: true
 
 window_managers:
-  awesome: true
+  awesome: false
   qtile: true
 
 pkg_select:

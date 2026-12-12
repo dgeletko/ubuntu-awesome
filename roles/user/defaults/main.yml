@@ -8,7 +8,7 @@ pkg_enable:
   libreoffice: false
   neovim: true
   rust: false
-  virtualbox: true
+  virtualbox: false
   vscode: false
   wireshark: false
 
